@@ -7,8 +7,8 @@ You can use any editor, but we should use: http://editorconfig.org/
 .jshint / .jlint
 
 # Bower updates
-bower list (LIST LATEST DEPENDENCIES)
-bower  qunit#1.19.0 --save (THIS WILL SAVE THE VERSION ON THE BOWER.JSON)
+* bower list (LIST LATEST DEPENDENCIES)
+* Then specify the version to install: bower qunit#1.19.0 --save (THIS WILL SAVE THE VERSION ON THE BOWER.JSON)
 
 Update the dependencies carefully (check if everything)
 
