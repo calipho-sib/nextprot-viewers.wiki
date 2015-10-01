@@ -29,6 +29,25 @@ The bower.json main should have dist/penny.js
 
 For templates they should be put in a folder called template (*tmp), but when compiled they should be put in a folder called build.
 
+
+#  names
+
+* User meaningful names in camel case!
+* method names should start with lowercase 
+* variable names should start with lowercase
+* class names should start with UpperCase
+
+Bower 
+main : define the version in dist
+Project dependencies
+
+Tests
+karma, qunit?
+
+max lines of code per js file? 250?
+
+vendor.js vs app.js
+
 ```
 Concating for development
  concat: {
@@ -67,22 +86,5 @@ Minify for production
                 dest: 'dist/nextprot.bundle.js'
             }
         }
+
 ```
-
-#  names
-
-* User meaningful names in camel case!
-* method names should start with lowercase 
-* variable names should start with lowercase
-* class names should start with UpperCase
-
-Bower 
-main : define the version in dist
-Project dependencies
-
-Tests
-karma, qunit?
-
-max lines of code per js file? 250?
-
-vendor.js vs app.js
