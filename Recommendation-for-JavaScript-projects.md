@@ -1,10 +1,13 @@
 # Environment setup
 
-Requirements: install node (npm) / install bower (npm)
+Requirements: 
+* install node (npm)
+* install bower (npm)
 
 You can use any editor, but we should use: http://editorconfig.org/
-.editorconfig
-.jshint / .jlint
+
+* .editorconfig TODO FIND A CONFIG
+* .jshint / .jlint TODO FIND A CONFIG
 
 # Bower updates
 * bower list (LIST LATEST DEPENDENCIES)
@@ -78,8 +81,8 @@ main : define the version in dist
 Project dependencies
 
 Tests
+karma, qunit?
 
-Line of Codes
+max lines of code per js file? 250?
 
-A file should not contain more than 250 locs…. (try to split them up) use objects!
-
+vendor.js vs app.js
