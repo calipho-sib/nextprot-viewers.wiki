@@ -1,4 +1,4 @@
-Set up your environment
+# Environment setup
 
 Requirements: install node (npm) / install bower (npm)
 
@@ -6,18 +6,18 @@ You can use any editor, but we should use: http://editorconfig.org/
 .editorconfig
 .jshint / .jlint
 
-
-Bower updates….
+# Bower updates
 bower list (LIST LATEST DEPENDENCIES)
 bower  qunit#1.19.0 --save (THIS WILL SAVE THE VERSION ON THE BOWER.JSON)
 
 Update the dependencies carefully (check if everything)
 
-Project directories
+# Project directories
+
 Let’s assume a project called: penny
 
-src contains one or more source file. If only one source, give it the name penny-core.js, so you can add more afterwards: penny-utils.js, ...
-dist (NEVER EDIT IN THIS DIRECTORY) it contains: 
+* src contains one or more source file. If only one source, give it the name penny-core.js, so you can add more afterwards: penny-utils.js, ...
+* dist (NEVER EDIT IN THIS DIRECTORY) it contains: 
 concat of all sources in src and the name of this file should be penny.js (not minified)
 concat minified should be called penny.min.js
 bundle with dependencies should be called penny.bundle.js
@@ -26,7 +26,7 @@ The bower.json main should have dist/penny.js
 
 For templates they should be put in a folder called template (*tmp), but when compiled they should be put in a folder called build.
 
-
+```
 Concating for development
  concat: {
             options: {
@@ -48,12 +48,11 @@ Concating for development
                 dest: 'dist/nextprot.bundle.js'
             }
 
-        },
-
-
+        }
+```
 Minify for production
 
-
+```
         uglify: {
             options : {sourceMap : true},
             basic: {
@@ -66,8 +65,7 @@ Minify for production
             }
         },
 
-
-
+```
 
 Bower 
 main : define the version in dist
@@ -78,5 +76,4 @@ Tests
 Line of Codes
 
 A file should not contain more than 250 locs…. (try to split them up) use objects!
-
 
