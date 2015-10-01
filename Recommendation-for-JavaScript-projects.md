@@ -63,9 +63,15 @@ Minify for production
                 src: 'dist/nextprot.bundle.js',
                 dest: 'dist/nextprot.bundle.js'
             }
-        },
-
+        }
 ```
+
+#  names
+
+* User meaningful names in camel case!
+* method names should start with lowercase 
+* variable names should start with lowercase
+* class names should start with UpperCase
 
 Bower 
 main : define the version in dist
