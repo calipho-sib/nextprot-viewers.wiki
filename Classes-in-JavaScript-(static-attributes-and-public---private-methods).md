@@ -22,3 +22,19 @@ var MyLearningClass = (function () {
 }());
 
 ```
+If you try the following
+
+```javascript
+
+var mlc1 = new MyLearningClass("one");
+var mlc2 = new MyLearningClass("two");
+
+mlc1.getMainAttribute();
+mlc2.getMainAttribute();
+
+// you will get
+
+two 
+two
+
+```
