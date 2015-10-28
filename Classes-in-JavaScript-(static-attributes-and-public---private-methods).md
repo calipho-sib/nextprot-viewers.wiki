@@ -77,3 +77,12 @@ two
 two
 
 ```
+
+# Export for nodejs / biojs
+
+```javascript
+if((module !== 'undefined') && (module.exports != 'undefined')){
+    module.exports = MyLearningClass;
+}
+
+```
